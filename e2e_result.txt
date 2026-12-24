@@ -1,0 +1,12 @@
+connected=True
+state=● ライブ接続中
+cards=14.8,27.4,39.5,1016.6
+sn=S/N: EF1479 fw=FW: E250 meas=測定時刻: 2026-12-24 14:30:00
+series_len=1
+x_view_span_s=1200
+y_view=[14.312, 15.312]
+csv_exists=True
+csv_head=acquired_at,device_time,meas_time,cycle_min,radon_bq_m3,temperature_c,humidity_rh,pressure_mbar,serial,firmware,raw_hex
+csv_rows=1
+shot_saved=True
+after_disconnect=● 履歴表示（オフライン）
