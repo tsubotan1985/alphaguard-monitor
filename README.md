@@ -3,6 +3,8 @@
 Genitron / Bertin **AlphaGUARD PQ2000 PRO**（"overdrive" 版, S/N `EF1479`, FW `E250`）を
 RS232（USB-Serial CH340）経由で読む Windows GUI モニター／ロガー。
 
+**ダウンロード**: [Releases](https://github.com/tsubotan1985/alphaguard-monitor/releases) に実行ファイル `AlphaGuardMonitor.exe`（venv 不要）を置いています。
+
 - ライブ取得：Rn 濃度・温度・相対湿度・気圧、装置時刻、測定時刻、周期、S/N、FW
 - グラフ：Rn 濃度（時系列）、環境（温度・湿度／気圧 の 2 段）
 - ログ：10 分ごとの新規測定を自動で CSV 追記。起動時に履歴を読み込んで描画
